@@ -6,18 +6,22 @@ body {
     padding: 0;
     min-height: 100vh;
   }
-  
+  .header {
+    text-align: center;
+    margin-top: 32px;
+    margin-bottom: 18px;
+  }
   h1 {
-    text-align: left;
     color: #8eb6ff;
     font-weight: 700;
-    font-size: 2.4em;
-    margin: 32px 0 8px 60px;
+    font-size: 2.5em;
+    margin-bottom: 8px;
+  }
+  .center-title {
+    text-align: center;
   }
   .subtitle {
     color: #a6b3da;
-    margin-left: 60px;
-    margin-bottom: 28px;
     font-size: 1.05em;
   }
   .container {
@@ -35,15 +39,13 @@ body {
     flex: 2 1 490px;
     min-width: 380px;
   }
-  
-  .task-form, .strategy-select, .task-list, .graph-container {
+  .task-form, .strategy-select, .task-list, .graph-container, .top-tasks {
     background: #23284e;
     padding: 28px 18px;
     border-radius: 16px;
     box-shadow: 0 4px 24px #0006;
     margin-bottom: 24px;
   }
-  
   input, select, button {
     background: #1d2040;
     border: none;
@@ -54,11 +56,9 @@ body {
     font-size: 16px;
     width: 95%;
   }
-  
   input:focus, select:focus {
     outline: 2px solid #5468ff;
   }
-  
   button {
     background: linear-gradient(90deg, #5468ff 40%, #8eb6ff 100%);
     color: #fff;
@@ -70,16 +70,22 @@ body {
     transition: transform 0.1s;
     width: 100%;
   }
-  
   button:hover {
     transform: scale(1.03);
     background: linear-gradient(90deg, #8eb6ff 40%, #5468ff 100%);
   }
-  
-  .priority-High { background: #ff5b5b; color: #fff; border-radius: 10px; padding: 4px 8px;}
+  .priority-High { background: #ff6565; color: #fff; border-radius: 10px; padding: 4px 8px;}
   .priority-Medium { background: #ffe882; color: #23284e; border-radius: 10px; padding: 4px 8px;}
   .priority-Low { background: #76e19b; color: #23284e; border-radius: 10px; padding: 4px 8px;}
-  
+  .material-icons {
+    font-size: 22px;
+    cursor: pointer;
+    color: #ff6565;
+    vertical-align: middle;
+  }
+  .material-icons:hover {
+    color: #ff2222;
+  }
   table {
     width: 100%;
     border-collapse: collapse;
@@ -88,17 +94,15 @@ body {
     overflow: hidden;
     margin-top: 14px;
   }
-  
   th, td {
     padding: 10px;
     text-align: left;
     border-bottom: 1px solid #303560;
   }
-  
-  th { background: #23284e; color: #8eb6ff; }
+  th { background: #23284e; color: #8eb6ff;}
   td { color: #eaf2fb; font-size: 14px; line-height: 1.4;}
-  
-  .graph-container h2 {
+  .graph-container h2,
+  .top-tasks h2 {
     margin-bottom: 10px;
     color: #9ad7ff;
   }
@@ -110,9 +114,30 @@ body {
     box-shadow: 0 2px 12px #0005;
     margin-top: 2px;
   }
+  .top-tasks ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .top-tasks li {
+    background: #1b2040;
+    color: #8eb6ff;
+    border-radius: 12px;
+    margin-bottom: 8px;
+    padding: 12px 18px;
+    box-shadow: 0 2px 8px #5468ff44;
+    font-weight: 600;
+    font-size: 1.05em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .top-tasks .material-icons {
+    font-size: 16px;
+    color: #ffe882;
+  }
   @media (max-width: 960px) {
     .container { flex-direction: column; margin: 0 15px;}
     .left-panel, .right-panel { max-width: 100%;}
-    h1, .subtitle { margin-left: 15px;}
   }
   
